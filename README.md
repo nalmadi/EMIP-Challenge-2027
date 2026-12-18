@@ -1,4 +1,4 @@
-# EMIP-Challenge-2027
+# EMIP-Challenge-2027 (Coming Soon!)
 The Eye Movement In Programming Data Correction (EMIP-DC) Challenge
 
 
